@@ -34,6 +34,7 @@ std::count_if: Count sliders that are disabled.
 std::equal: Compare two subranges of controls to check if they are identical.
 
 **3. Implementation Example:**
+
 codeauto invisibleControl = std::find_if(controls.begin(), controls.end(),    [](const Control& ctrl) { return ctrl.state == "invisible"; }); 
 
 **Output Results:**
